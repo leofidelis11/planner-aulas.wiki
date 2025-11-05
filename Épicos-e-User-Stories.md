@@ -20,9 +20,9 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 | ID     | User Story                                                                                             | Estimativa de Esforço |
 |---------|--------------------------------------------------------------------------------------------------------|------------------------|
-| **US04** | Como instrutor, quero marcar um tema como concluído para atualizar meu progresso automaticamente.               | Alta                  |
-| **US05** | Como instrutor, quero desmarcar um tema caso precise revisá-lo novamente.                                       | Alta                  |
-| **US06** | Como instrutor, quero ver a barra de progresso sendo atualizada em tempo real conforme marco as aulas.          | Média                   |
+| **US03** | Como instrutor, quero marcar um tema como concluído para atualizar meu progresso automaticamente.               | Alta                  |
+| **US04** | Como instrutor, quero desmarcar um tema caso precise revisá-lo novamente.                                       | Alta                  |
+| **US05** | Como instrutor, quero ver a barra de progresso sendo atualizada em tempo real conforme marco as aulas.          | Média                   |
 
 ---
 
@@ -31,8 +31,8 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 | ID     | User Story                                                                                             | Estimativa de Esforço |
 |---------|--------------------------------------------------------------------------------------------------------|------------------------|
-| **US07** | Como instrutor, quero expandir e colapsar seções por ano e disciplina para facilitar a navegação.      | Média                  |
-| **US08** | Como instrutor, quero que a interface apresente uma estrutura limpa e organizada para facilitar o uso. | Baixa                  |
+| **US06** | Como instrutor, quero expandir e colapsar seções por ano e disciplina para facilitar a navegação.      | Média                  |
+| **US07** | Como instrutor, quero que a interface apresente uma estrutura limpa e organizada para facilitar o uso. | Baixa                  |
 
 ---
 
@@ -41,8 +41,8 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 | ID     | User Story                                                                                                      | Estimativa de Esforço |
 |---------|-----------------------------------------------------------------------------------------------------------------|------------------------|
-| **US09** | Como instrutor, quero que o progresso das aulas seja salvo automaticamente para não perder informações.        | Alta                   |
-| **US10** | Como instrutor, quero que o sistema recupere meu progresso ao reabrir a aplicação.                             | Alta                  |
+| **US08** | Como instrutor, quero que o progresso das aulas seja salvo automaticamente para não perder informações.        | Alta                   |
+| **US09** | Como instrutor, quero que o sistema recupere meu progresso ao reabrir a aplicação.                             | Alta                  |
 
 ---
 
