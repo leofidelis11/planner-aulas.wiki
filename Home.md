@@ -13,12 +13,9 @@ Definir a abordagem, o escopo e os critérios de teste a serem aplicados durante
 
 Este plano contempla os seguintes tópicos:
 
-- **Requisitos Funcionais:** funcionalidades que o sistema deve obrigatoriamente atender.  
-- **Requisitos Não Funcionais:** aspectos relacionados a desempenho, segurança, compatibilidade e usabilidade.  
+- **Requisitos Funcionais:** funcionalidades que o sistema deve obrigatoriamente atender.   
 - **Épicos e User Stories:** detalhamento dos comportamentos esperados do sistema sob a perspectiva do usuário.  
 - **Condições de Teste:** critérios e pontos de verificação utilizados para validar cada requisito.  
-- **Missões de Testes Exploratórios:** cenários abertos para investigação e descoberta de comportamentos não previstos.  
-- **Testes Não Funcionais:** atividades voltadas à verificação de performance, carga, segurança e acessibilidade.  
 
 ---
 
