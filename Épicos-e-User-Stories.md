@@ -20,23 +20,14 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 | ID     | User Story                                                                                             | Estimativa de Esforço |
 |---------|--------------------------------------------------------------------------------------------------------|------------------------|
-| **US03** | Como instrutor, quero visualizar o progresso das aulas de cada disciplina para acompanhar meu avanço. | Média                  |
-
----
-
-## ✅ Épico 3 — Marcação de Aula Concluída  
-**Rastreabilidade:** Relacionado ao requisito funcional **RF03**
-
-| ID     | User Story                                                                                                       | Estimativa de Esforço |
-|---------|------------------------------------------------------------------------------------------------------------------|------------------------|
 | **US04** | Como instrutor, quero marcar um tema como concluído para atualizar meu progresso automaticamente.               | Alta                  |
 | **US05** | Como instrutor, quero desmarcar um tema caso precise revisá-lo novamente.                                       | Alta                  |
 | **US06** | Como instrutor, quero ver a barra de progresso sendo atualizada em tempo real conforme marco as aulas.          | Média                   |
 
 ---
 
-## 🧭 Épico 4 — Navegação e Usabilidade  
-**Rastreabilidade:** Relacionado ao requisito funcional **RF04**
+## 🧭 Épico 3 — Navegação e Usabilidade  
+**Rastreabilidade:** Relacionado ao requisito funcional **RF03**
 
 | ID     | User Story                                                                                             | Estimativa de Esforço |
 |---------|--------------------------------------------------------------------------------------------------------|------------------------|
@@ -45,8 +36,8 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 ---
 
-## 💾 Épico 5 — Persistência dos Dados  
-**Rastreabilidade:** Relacionado ao requisito funcional **RF05**
+## 💾 Épico 4 — Persistência dos Dados  
+**Rastreabilidade:** Relacionado ao requisito funcional **RF04**
 
 | ID     | User Story                                                                                                      | Estimativa de Esforço |
 |---------|-----------------------------------------------------------------------------------------------------------------|------------------------|
