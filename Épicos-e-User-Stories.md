@@ -5,7 +5,7 @@ Cada épico é detalhado por meio de **user stories** que descrevem as necessida
 
 ---
 
-## 🧩 Épico 1 — Autenticação de Instrutor  
+## ⚡️ Épico 1 — Autenticação de Instrutor  
 **Rastreabilidade:** Relacionado ao requisito funcional **RF01**
 
 | ID     | User Story                                                                                                   | Estimativa de Esforço |
