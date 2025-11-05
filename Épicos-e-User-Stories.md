@@ -1,11 +1,11 @@
-# 🌟 Épicos e User Stories
+# ⚡️ Épicos e User Stories
 
 Esta seção apresenta os **épicos** do sistema e sua **rastreabilidade com os requisitos funcionais (RF)** correspondentes.  
 Cada épico é detalhado por meio de **user stories** que descrevem as necessidades do usuário e suas respectivas **estimativas de esforço**.
 
 ---
 
-## ⚡️ Épico 1 — Autenticação de Instrutor  
+## 🗝️ Épico 1 — Autenticação de Instrutor  
 **Rastreabilidade:** Relacionado ao requisito funcional **RF01**
 
 | ID     | User Story                                                                                                   | Estimativa de Esforço |
