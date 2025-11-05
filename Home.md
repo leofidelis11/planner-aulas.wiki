@@ -28,5 +28,3 @@ A estratégia de testes combina **testes manuais, automatizados e exploratórios
 
 
 
-📌 *Este documento é vivo e será atualizado continuamente conforme o projeto evolui e novos requisitos forem adicionados.*
-
