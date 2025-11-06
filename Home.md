@@ -16,12 +16,8 @@ Este plano contempla os seguintes tópicos:
 - **Requisitos Funcionais:** funcionalidades que o sistema deve obrigatoriamente atender.   
 - **Épicos e User Stories:** detalhamento dos comportamentos esperados do sistema sob a perspectiva do usuário.  
 - **Condições de Teste:** critérios e pontos de verificação utilizados para validar cada requisito.  
-
+- **Requisitos Não Funcionais:** características não funcionais que o sistema deve atender.
 ---
-
-## 🧭 Abordagem de Teste
-
-A estratégia de testes combina **testes manuais, automatizados e exploratórios**, garantindo cobertura ampla e eficiente em diferentes níveis.
 
 
 
